@@ -1,5 +1,5 @@
 couchbase==4.3.2
-langchain==0.3.3
+langchain==0.3.30
 langchain_openai==0.2.2
 langgraph==0.2.38
 pydantic==2.9.2
